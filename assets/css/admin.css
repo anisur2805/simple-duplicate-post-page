@@ -1,0 +1,25 @@
+/* SafeClone Admin Styles */
+
+.safeclone-duplicate-btn {
+    background-color: #2271b1 !important;
+    border-color: #2271b1 !important;
+    color: #fff !important;
+    transition: all 0.2s ease;
+}
+
+.safeclone-duplicate-btn:hover,
+.safeclone-duplicate-btn:focus {
+    background-color: #135e96 !important;
+    border-color: #135e96 !important;
+    color: #fff !important;
+}
+
+/* Adjust button size if needed to fit row actions */
+.row-actions .safeclone-duplicate-btn {
+    display: inline-block;
+    padding: 0 8px;
+    line-height: 2;
+    height: auto;
+    min-height: 24px;
+    vertical-align: middle;
+}
